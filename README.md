@@ -2,6 +2,8 @@
 
 **Veja o que ocupa seu disco e libere espaço em segundos.**
 
+![SizeSight no tema escuro](docs/screenshot-dark.png)
+
 SizeSight é um visualizador de espaço em disco open source, portátil e muito rápido para Windows. Ele mostra todo o conteúdo de um disco ou pasta como um **treemap interativo**: cada retângulo é um arquivo ou pasta, com área proporcional ao tamanho. A ideia é ajudar a **inspecionar** e **limpar** o disco.
 
 - **Rápido**: varredura paralela das pastas e, como administrador, leitura direta da MFT do NTFS para analisar discos inteiros em segundos.
@@ -34,6 +36,8 @@ O painel lateral traz quatro abas:
 - **Tipos**: espaço por categoria e extensão. Clique para destacar no mapa.
 - **Limpeza**: candidatos à limpeza agrupados, com o total recuperável.
 - **Cesta**: os itens marcados, com o total a liberar. Exclua tudo de uma vez.
+
+![Tema claro com sugestões de limpeza](docs/screenshot-light.png)
 
 Por padrão os itens vão para a **Lixeira**. A exclusão permanente pede uma confirmação extra.
 
